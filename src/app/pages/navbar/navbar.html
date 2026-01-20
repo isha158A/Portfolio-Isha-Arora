@@ -1,0 +1,23 @@
+<nav class="nav">
+  <div class="logo">MyPortfolio</div>
+
+  <div class="hamburger" (click)="toggleMenu()">
+    <i
+      class="fas"
+      [ngClass]="menuOpen ? 'fa-times' : 'fa-bars'"
+    ></i>
+  </div>
+
+  <div class="links" [class.active]="menuOpen">
+    <a routerLink="" routerLinkActive="active" (click)="closeMenu()">Home</a>
+    <a routerLink="/education" routerLinkActive="active" (click)="closeMenu()">Education</a>
+    <a routerLink="/project" routerLinkActive="active" (click)="closeMenu()">Projects</a>
+    <a routerLink="/skills" routerLinkActive="active" (click)="closeMenu()">Skills</a>
+    <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+
+   
+    <a href="https://github.com/isha158A" target="_blank" aria-label="GitHub">
+      <i class="fab fa-github"></i>
+    </a>
+  </div>
+</nav>

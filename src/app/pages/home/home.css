@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+
+}
+
+.home-container {
+  background-color: black;
+  color: white;
+  padding: 80px 140px;
+  
+}
+
+
+.section-title {
+ text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  background:  #a855f7;
+}
+
+
+.home-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   gap: 40px;
+}
+
+.text-content {
+  flex: 1;
+
+ /* width: 50%;*/
+}
+
+.text-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.text-content h1 span {
+  color: #a855f7;
+}
+
+.text-content p {
+  max-width: 600px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  color: #d1d5db;
+}
+
+
+.button-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition:all 0.3s ease;
+}
+.btn:focus {
+  outline: 2px solid #a855f7;
+  outline-offset: 4px;
+}
+
+.primary-btn {
+  background-color: #a855f7;
+  color: black;
+}
+
+.primary-btn:hover {
+  background-color: white;
+}
+
+
+.secondary-btn {
+  border: 2px solid #a855f7;
+  color: #a855f7;
+}
+
+.secondary-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.image-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image-content img {
+  width: 100%;
+  max-width: 320px;
+  height: 320px;
+  border-radius: 70px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 5px solid whitesmoke;
+}
+@media (max-width: 768px) {
+.home-container {
+    padding: 60px 30px;
+  }
+  .home-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-content h1 {
+    font-size: 2.4rem;
+  }
+  .text-content p {
+    max-width: 100%;
+  }
+
+  .button-group {
+    justify-content: center;
+  }
+
+  .image-content img {
+    max-width: 240px;
+    margin-top: 30px;
+  }
+}
+@media (max-width: 480px) {
+  .home-container {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .text-content h1 {
+    font-size: 2rem;
+  }
+
+  .text-content p {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+
+  .image-content img {
+    max-width: 200px;
+    border-radius: 50px;
+  }
+}
+@media (max-width: 320px) {
+  .home-container {
+    padding: 30px 15px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .text-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .text-content p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .button-group {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .image-content img {
+    max-width: 170px;
+    border-radius: 40px;
+  }
+}

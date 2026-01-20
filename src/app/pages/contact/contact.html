@@ -1,0 +1,66 @@
+<div class="contact-container">
+  <h1 class="title">Get In Touch</h1>
+
+  <div class="contact-content">
+    <!-- Left Section -->
+    <div class="contact-info">
+      <h2 class="subtitle">Let's talk</h2>
+      <p class="description">
+        I'd love to hear from you! Whether you have a question, want to discuss a project, or just
+        want to say hello, feel free to reach out. Looking forward to connecting with you!
+      </p>
+
+      <div class="info-item">
+        <span class="icon">✉</span>
+        <span>arora.isha158@gmail.com</span>
+      </div>
+
+      <div class="info-item">
+        <span class="icon">☎</span>
+        <span>+91 8283843398</span>
+      </div>
+
+      <div class="info-item">
+        <span class="icon">📍</span>
+        <span>Jalandhar, Punjab</span>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="contact-form">
+      <form [formGroup]="profileForm">
+        <form [formGroup]="profileForm">
+          <label>Your Name</label>
+          <input type="text" placeholder="Enter your name" formControlName="name" />
+
+          @if (profileForm.get('name')?.touched && profileForm.get('name')?.invalid) {
+            <span class="color"> Name is required </span>
+          }
+
+          <label>Your Email</label>
+          <input type="email" placeholder="Enter your email" formControlName="email" />
+
+          @if (profileForm.get('email')?.touched && profileForm.get('email')?.invalid) {
+            <span class="color">
+              @if (profileForm.get('email')?.errors?.['required']) {
+                Email is required
+              }
+              @if (profileForm.get('email')?.errors?.['email']) {
+                Enter a valid email
+              }
+            </span>
+          }
+
+          <label>Write your message here</label>
+          <textarea placeholder="Enter your message" formControlName="message"></textarea>
+
+          @if (profileForm.get('message')?.touched && profileForm.get('message')?.invalid) {
+            <span class="color"> Message is required </span>
+          }
+        </form>
+
+        <button>Submit</button>
+      </form>
+    </div>
+  </div>
+</div>
